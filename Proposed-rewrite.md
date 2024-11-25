@@ -260,9 +260,9 @@ The intricacies of which folder to install to for a system install, or how to cr
 
 <br>
 
-Available build options are listed in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake). We'll cover here the commonly needed ones for Linux builds.
-
 ## Common build options
+
+Available build options are listed in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake). We'll cover here the commonly needed ones for Linux builds.
 
 ### Portable mode
 To configure a build that can be launched in portable mode, you need :
