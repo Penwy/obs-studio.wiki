@@ -268,7 +268,7 @@ Available build options are listed in the [CMake build system documentation](htt
 To configure a build that can be launched in portable mode, you need :
 * `"ENABLE_RELOCATABLE": true,`
 * `"ENABLE_PORTABLE_CONFIG": true,`
-* `"CEF_ROOT_DIR": {"type": "STRING", "value": "<path_to_install_to>"},`
+* `"CMAKE_INSTALL_PREFIX": {"type": "STRING", "value": "<path_to_install_to>"},`
 
 ### OBS-browser
 To configure a build with browser support, you need :
