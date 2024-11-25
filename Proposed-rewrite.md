@@ -287,7 +287,7 @@ There are two options to enable/disable building with NVENC :
 * `"ENABLE_FFMPEG_NVENC"` for the ffmpeg-provided nvenc
 
 ### LibajanTV2
-By default, OBS is configured to build with AJA I/O devices support enabled. This requires [libajantv2](https://github.com/aja-video/libajantv2) to be installed./
+By default, OBS is configured to build with AJA I/O devices support enabled. This requires [libajantv2](https://github.com/aja-video/libajantv2) to be installed.
 Alternatively, you can disable it with :
 * `"ENABLE_AJA": false,`
 
