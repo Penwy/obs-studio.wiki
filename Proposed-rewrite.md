@@ -4,15 +4,7 @@
 <br>
 
 
-# Getting the source and dependencies
-
-## Source code
-
-1. Open a Terminal window, create and switch to a directory you want to have OBS checked out into.
-2. Clone the repository including **submodules**: `git clone --recursive https://github.com/obsproject/obs-studio.git`
-
-If you do not know what submodules are, or you are not using Git from the command line, **PLEASE make sure to fetch the submodules too**. Do not use the GitHub source .tar as it does not include all the required source files. Always use the appropriate Git tag with the associated submodules.
-
+# Getting the dependencies and source
 
 ## Dependencies
 
@@ -235,6 +227,14 @@ If you wish to build OBS with browser support, you will need to download the pre
 Version 127.0.6533.100, for use with OBS 31+ can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz).
 
 <!-- CHECK : Should we also link to older versions? is there any way to setup a permalink to latest?  -->
+
+## Source code
+
+1. Open a Terminal window, create and switch to a directory you want to have OBS checked out into.
+2. Clone the repository including **submodules**: `git clone --recursive https://github.com/obsproject/obs-studio.git`
+
+If you do not know what submodules are, or you are not using Git from the command line, **PLEASE make sure to fetch the submodules too**. Do not use the GitHub source .tar as it does not include all the required source files. Always use the appropriate Git tag with the associated submodules.
+
 
 <br>
 <br>
