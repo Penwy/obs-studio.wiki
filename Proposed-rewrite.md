@@ -243,15 +243,13 @@ Version 127.0.6533.100, for use with OBS 31+ can be found [here](https://cdn-fas
 
 Configuring the build project is done through cmake presets, e.g.:
 ```
-cmake --preset ubuntu
+cmake --preset <preset_name>
 ```
-OBS ships with two default presets for linux, `ubuntu` and `ubuntu-ci` (which are not strictly restricted to working on ubuntu), the setup for which can be found in the `CMakePresets.json` file.
-
 
 It is recommended that you create your own preset in order to easily change the options you need. This is done by creating a `CMakeUserPresets.json` file and specifiying your custom preset in it. See the cmake-presets [documentation](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html) for details.\
 Alternatively, you can specify options overrides directly on the command line with the `-D` switch, e.g.:
 ```
-cmake --preset ubuntu -DENABLE_BROWSER=ON
+cmake --preset <preset_name> -DENABLE_BROWSER=ON
 ```
 to set `ENABLE_BROWSER` to `ON`.
 
